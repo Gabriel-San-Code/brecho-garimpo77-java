@@ -1,5 +1,5 @@
 
-### `IFRS - Campus Porto Alegre` - Linguagem de Programação Orientada à Objetos - Projeto Final da disciplina
+### `IFRS - Campus Porto Alegre` - Projeto Final da disciplina de `Linguagem de Programação Orientada à Objetos`
 
 
 # Brechó Garimpo 77 — Controle de Estoque e Vendas
