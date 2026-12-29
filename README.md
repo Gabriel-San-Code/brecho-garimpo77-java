@@ -19,4 +19,4 @@ Sistema desenvolvido em Java (Programação Orientada a Objetos) para gerenciame
 ## Como executar
 1. Clone o repositório:
    ```bash
-   git clone [https://github.com/SEU-USUARIO/brecho-garimpo77-java.git](https://github.com/SEU-USUARIO/brecho-garimpo77-java.git)
+   git clone [https://github.com/Gabriel-San-Code/brecho-garimpo77-java.git](https://github.com/Gabriel-San-Code/brecho-garimpo77-java.git)
